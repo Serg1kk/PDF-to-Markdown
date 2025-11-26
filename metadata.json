@@ -1,0 +1,5 @@
+{
+  "name": "Document to Markdown Converter",
+  "description": "Мгновенная конвертация документов (PDF, DOC, DOCX) в формат Markdown с сохранением структуры.",
+  "requestFramePermissions": []
+}
